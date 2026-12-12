@@ -1,67 +1,49 @@
-# 👋 Hi, I'm Mouad Ait Ha
+# Mouad Ait Ha
 
-### Cloud Data & AI Engineer · Dual-Certified Google Cloud Professional · Morocco 🇲🇦
+**Cloud Data & AI Engineer · Google Cloud Professional Data Engineer & Machine Learning Engineer · Morocco**
 
-I build data pipelines and AI systems that are meant to run in production, not just in a notebook. Right now I'm working on **ContextOS**, a backend that shows exactly what context an AI app received and where it came from.
+I build production data pipelines and AI systems, with a focus on agentic AI, retrieval and the context that LLM applications depend on.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mouad-ait-ha-67427521b/)
-[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://kaggle.com/mo0103)
-[![Medium](https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@mouadaitha)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mouadaitha@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/mouad-ait-ha-67427521b/) · [Kaggle](https://kaggle.com/mo0103) · [Medium](https://medium.com/@mouadaitha) · [Email](mailto:mouadaitha@gmail.com)
 
 ---
 
-## 🎯 What I focus on
+## Focus
 
-- **Data engineering:** batch and real-time pipelines with Kafka, Spark, Beam/Dataflow and BigQuery.
-- **Applied AI and LLMs:** RAG systems, multi-agent pipelines and retrieval with vector search.
-- **MLOps and cloud:** taking models and services to production on GCP with Docker, Kubernetes and CI/CD.
+- **Agentic AI:** multi-agent pipelines, tool use and orchestration, with deterministic checks around LLM decisions.
+- **Retrieval and context engineering:** RAG, hybrid search, vector databases and provenance for what a model sees.
+- **Data engineering:** batch and streaming pipelines on GCP.
+- **MLOps:** taking models and AI services to production with containers, orchestration and CI/CD.
 
-## 🏆 Certifications
+## Featured projects
 
-- **Google Cloud Professional Data Engineer**: BigQuery, Dataflow, Dataproc
-- **Google Cloud Professional Machine Learning Engineer**: Vertex AI, TFX, model governance
+**[ContextOS](https://github.com/MouadAH2003/ContextOS)** (in progress)
+Infrastructure for AI apps that ingests documents, chunks and embeds them, and assembles versioned context packages with full provenance for every item. Phases 1 to 3 of the roadmap are built; a validation engine for stale, duplicate and conflicting context is next.
+*FastAPI, PostgreSQL + pgvector, SQLAlchemy, Alembic, Docker, pytest*
 
----
+**[SecureLoop](https://github.com/MouadAH2003/SecureLoop)**
+A five-agent pipeline that turns a GitLab SAST finding into a merge-ready fix: context collection, exploitability analysis with early dismissal of false positives, patch and regression test, OWASP / NIST / CIS mapping, and a documented merge request. Built for the GitLab AI Hackathon, 54 tests.
+*Python, Claude, GitLab Duo Agent Platform, Flask, pytest*
 
-## 🚀 Featured projects
+## Technical skills
 
-| Project | What it does | Built with |
-| :--- | :--- | :--- |
-| **[ContextOS](https://github.com/MouadAH2003/ContextOS)** 🚧 | Ingests documents, chunks and embeds them, and assembles versioned context packages for AI apps, with full provenance for every item. Phases 1 to 3 of the roadmap are built; the validation engine is next. | FastAPI, PostgreSQL + pgvector, SQLAlchemy, Alembic, Docker, pytest |
-| **[SecureLoop](https://github.com/MouadAH2003/SecureLoop)** | A five-agent pipeline that turns a GitLab SAST finding into a merge-ready fix, with a regression test and OWASP / NIST / CIS mapping. Built for the GitLab AI Hackathon, 54 tests. | Python, Claude, GitLab Duo, Flask, pytest |
+| Area | Technologies |
+| :--- | :--- |
+| **Agentic AI & LLMs** | Multi-agent orchestration, tool calling, Claude, OpenAI, LangChain, LlamaIndex, Hugging Face |
+| **Retrieval** | RAG, hybrid lexical-semantic search, embeddings, pgvector, Qdrant |
+| **Machine learning** | TensorFlow, PyTorch, JAX, Vertex AI, TFX |
+| **Data engineering** | BigQuery, Dataflow / Apache Beam, Spark, Kafka, Pub/Sub, dbt, Airflow |
+| **Backend & databases** | Python, FastAPI, Flask, PostgreSQL, MongoDB, Redis |
+| **Cloud & MLOps** | GCP, AWS, Azure, Docker, Kubernetes (GKE), Terraform, Pulumi, Helm, GitHub Actions, ArgoCD, Kubeflow |
+| **Languages** | Python, SQL, Java, C++, JavaScript, Bash |
 
----
+**Currently exploring:** agent frameworks such as LangGraph and CrewAI, the Model Context Protocol (MCP), and evaluation and guardrails for LLM agents.
 
-## 🛠️ Tech stack
+## Certifications
 
-| **Data Engineering** | **AI & Deep Learning** | **MLOps & Infrastructure** |
-| :--- | :--- | :--- |
-| **Streaming:** Pub/Sub, Kafka | **LLM orchestration:** LangChain, LlamaIndex | **Orchestration:** Kubernetes (GKE), Airflow |
-| **Warehouse / lake:** BigQuery, dbt, Spark | **Frameworks:** TensorFlow, PyTorch, JAX | **IaC:** Terraform, Pulumi, Helm |
-| **ETL / ELT:** Apache Beam, Dataflow | **GenAI:** Vertex AI, OpenAI, Hugging Face | **CI/CD:** GitHub Actions, ArgoCD, Kubeflow |
-| **Databases:** PostgreSQL, pgvector, MongoDB, Redis | **Retrieval:** vector search, hybrid ranking, RAG | **Backend:** FastAPI, Flask, Docker |
+- Google Cloud Professional Data Engineer
+- Google Cloud Professional Machine Learning Engineer
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,bash,js" alt="Languages" /><br/>
-  <img src="https://skillicons.dev/icons?i=gcp,azure,aws,docker,kubernetes,terraform" alt="Cloud" /><br/>
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,postgres,mongodb,redis,kafka,fastapi" alt="Tools" />
-</p>
+## Contact
 
----
-
-## 📈 GitHub activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mouadah2003&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mouadah2003&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170"/>
-</p>
-
----
-
-## 🤝 Let's connect
-
-I'm open to **data and AI engineering opportunities**, collaborations and interesting projects.
-
-- 💬 Ask me about: **GCP architecture, ML pipelines, RAG and data at scale.**
-- ⚡ Fun fact: if it's not automated, it's technical debt.
+Open to data and AI engineering roles and collaborations. The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/mouad-ait-ha-67427521b/) or [email](mailto:mouadaitha@gmail.com).
