@@ -7,7 +7,7 @@ I build data pipelines and AI systems that are meant to run in production, not j
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mouad-ait-ha-67427521b/)
 [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://kaggle.com/mo0103)
 [![Medium](https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@mouadaitha)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:moaudaitha@gmail.com)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mouadaitha@gmail.com)
 
 ---
 
@@ -30,8 +30,6 @@ I build data pipelines and AI systems that are meant to run in production, not j
 | :--- | :--- | :--- |
 | **[ContextOS](https://github.com/MouadAH2003/ContextOS)** 🚧 | Ingests documents, chunks and embeds them, and assembles versioned context packages for AI apps, with full provenance for every item. Phases 1 to 3 of the roadmap are built; the validation engine is next. | FastAPI, PostgreSQL + pgvector, SQLAlchemy, Alembic, Docker, pytest |
 | **[SecureLoop](https://github.com/MouadAH2003/SecureLoop)** | A five-agent pipeline that turns a GitLab SAST finding into a merge-ready fix, with a regression test and OWASP / NIST / CIS mapping. Built for the GitLab AI Hackathon, 54 tests. | Python, Claude, GitLab Duo, Flask, pytest |
-| **[Bitcoin Real-Time Dashboard](https://github.com/MouadAH2003/BitcoinRealTimeDashboard)** | Streams Bitcoin market data and computes moving averages, Bollinger Bands and RSI live on an interactive dashboard. | Kafka, Spark Streaming, Dash / Plotly, Docker Compose |
-| **[CuisineRAG](https://github.com/MouadAH2003/CuisineRAG)** | A RAG assistant for Moroccan recipes that adapts dishes to diets like vegan, gluten-free or keto. | FastAPI, LlamaIndex, Qdrant, Groq (Llama), Tavily, React |
 
 ---
 
