@@ -11,9 +11,9 @@ I build production data pipelines and AI systems, with a focus on agentic AI, re
 ## Focus
 
 - **Agentic AI:** multi-agent pipelines, tool use and orchestration, with deterministic checks around LLM decisions.
-- **Retrieval and context engineering:** RAG, hybrid search, vector databases and provenance for what a model sees.
-- **Data engineering:** batch and streaming pipelines on GCP.
-- **MLOps:** taking models and AI services to production with containers, orchestration and CI/CD.
+- **Retrieval and context engineering:** RAG, hybrid search and provenance for what a model sees.
+- **Data engineering:** production pipelines on Google Cloud with BigQuery and Airflow.
+- **Infrastructure:** containers and infrastructure as code, with tests that run on every change.
 
 ## Featured projects
 
@@ -37,15 +37,12 @@ A five-agent design that takes a GitLab security finding to a merge request: con
 
 | Area | Technologies |
 | :--- | :--- |
-| **Agentic AI & LLMs** | Multi-agent orchestration, tool calling, Claude, OpenAI, LangChain, LlamaIndex, Hugging Face |
-| **Retrieval** | RAG, hybrid lexical-semantic search, embeddings, pgvector, Qdrant |
-| **Machine learning** | TensorFlow, PyTorch, JAX, Vertex AI, TFX |
-| **Data engineering** | BigQuery, Dataflow / Apache Beam, Spark, Kafka, Pub/Sub, dbt, Airflow |
-| **Backend & databases** | Python, FastAPI, Flask, PostgreSQL, MongoDB, Redis |
-| **Cloud & MLOps** | GCP, AWS, Azure, Docker, Kubernetes (GKE), Terraform, Pulumi, Helm, GitHub Actions, ArgoCD, Kubeflow |
-| **Languages** | Python, SQL, Java, C++, JavaScript, Bash |
+| **AI agents & LLMs** | Google ADK, Gemini, Claude, LangChain, LlamaIndex, MCP, tool calling, RAG |
+| **Data engineering** | Python, SQL, BigQuery, Airflow (Cloud Composer), Dataiku, Kafka, Spark |
+| **Backend** | FastAPI, Flask, PostgreSQL, pytest |
+| **Infrastructure** | Google Cloud, Docker, Kubernetes, Terraform, GitHub Actions |
 
-**Currently exploring:** agent frameworks such as LangGraph and CrewAI, the Model Context Protocol (MCP), and evaluation and guardrails for LLM agents.
+**Currently exploring:** LangGraph, and evaluation and guardrails for LLM agents.
 
 ## Certifications
 
