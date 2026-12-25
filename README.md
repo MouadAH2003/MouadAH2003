@@ -11,9 +11,9 @@ I build production data pipelines and AI systems, with a focus on agentic AI, re
 ## Focus
 
 - **Agentic AI:** multi-agent pipelines, tool use and orchestration, with deterministic checks around LLM decisions.
-- **Retrieval and context engineering:** RAG, hybrid search and provenance for what a model sees.
-- **Data engineering:** production pipelines on Google Cloud with BigQuery and Airflow.
-- **Infrastructure:** containers and infrastructure as code, with tests that run on every change.
+- **Retrieval and context engineering:** RAG, hybrid search, vector databases and provenance for what a model sees.
+- **Data engineering:** batch and streaming pipelines on GCP.
+- **MLOps:** taking models and AI services to production with containers, orchestration and CI/CD.
 
 ## Featured projects
 
@@ -37,12 +37,15 @@ A five-agent design that takes a GitLab security finding to a merge request: con
 
 | Area | Technologies |
 | :--- | :--- |
-| **AI agents & LLMs** | Google ADK, Gemini, Claude, LangChain, LlamaIndex, MCP, tool calling, RAG |
-| **Data engineering** | Python, SQL, BigQuery, Airflow (Cloud Composer), Dataiku, Kafka, Spark |
-| **Backend** | FastAPI, Flask, PostgreSQL, pytest |
-| **Infrastructure** | Google Cloud, Docker, Kubernetes, Terraform, GitHub Actions |
+| **Agentic AI & LLMs** | Google ADK, Gemini, Claude, LangChain, LlamaIndex, MCP, multi-agent orchestration, tool calling, OpenAI, Hugging Face |
+| **Retrieval** | RAG, hybrid lexical-semantic search, embeddings, pgvector, Qdrant |
+| **Machine learning** | TensorFlow, PyTorch, JAX, Vertex AI, TFX |
+| **Data engineering** | BigQuery, Airflow (Cloud Composer), Dataiku, Kafka, Spark, Dataflow / Apache Beam, Pub/Sub, dbt |
+| **Backend & databases** | FastAPI, PostgreSQL, Redis |
+| **Cloud & MLOps** | GCP, Docker, Kubernetes (GKE), Terraform, GitHub Actions, AWS, Azure, Helm, ArgoCD, Kubeflow |
+| **Languages** | Python, SQL, Java |
 
-**Currently exploring:** LangGraph, and evaluation and guardrails for LLM agents.
+**Currently exploring:** agent frameworks such as LangGraph and CrewAI, and evaluation and guardrails for LLM agents.
 
 ## Certifications
 
