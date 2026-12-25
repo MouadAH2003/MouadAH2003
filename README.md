@@ -26,7 +26,7 @@ An on-call assistant for Apache Airflow. The first piece is [on PyPI](https://py
 *Python, Apache Airflow, PyPI, GitHub Actions*
 
 **[Horizon](https://github.com/MouadAH2003/horizon)**
-Time-series forecasting for people and AI agents. It puts statistical, machine learning and foundation models behind one interface, backtests them against a naive baseline, and offers the tools to agents over the Model Context Protocol (MCP). On Microsoft's stock price, no model beat the baseline, and the README says so.
+Time-series forecasting for people and AI agents. It puts statistical and machine learning models behind one interface, backtests them against a naive baseline, and offers the tools to agents over the Model Context Protocol (MCP). On Microsoft's stock price, no model beat the baseline, and the README says so.
 *Python, statsforecast, LightGBM, MCP, Claude, pytest*
 
 **[SecureLoop](https://github.com/MouadAH2003/SecureLoop)** (hackathon prototype)
