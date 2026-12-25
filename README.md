@@ -17,13 +17,21 @@ I build production data pipelines and AI systems, with a focus on agentic AI, re
 
 ## Featured projects
 
-**[ContextOS](https://github.com/MouadAH2003/ContextOS)** (in progress)
-Infrastructure for AI apps that ingests documents, chunks and embeds them, and assembles versioned context packages with full provenance for every item. Phases 1 to 3 of the roadmap are built; a validation engine for stale, duplicate and conflicting context is next.
-*FastAPI, PostgreSQL + pgvector, SQLAlchemy, Alembic, Docker, pytest*
+**[ContextOS](https://github.com/MouadAH2003/ContextOS)**
+A context debugger for RAG and agent systems. It assembles the context a model would receive, saves it as a snapshot with the source of every item, and checks it with 12 rules for problems such as stale facts, duplicates and sources that disagree. The Context Inspector web UI shows it all on one screen.
+*FastAPI, SQLAlchemy, PostgreSQL / SQLite, Next.js, TypeScript, Docker, pytest*
 
-**[SecureLoop](https://github.com/MouadAH2003/SecureLoop)**
-A five-agent pipeline that turns a GitLab SAST finding into a merge-ready fix: context collection, exploitability analysis with early dismissal of false positives, patch and regression test, OWASP / NIST / CIS mapping, and a documented merge request. Built for the GitLab AI Hackathon, 54 tests.
-*Python, Claude, GitLab Duo Agent Platform, Flask, pytest*
+**[DAGSleuth](https://github.com/MouadAH2003/dagsleuth)** (in progress)
+An on-call assistant for Apache Airflow. The first piece is [on PyPI](https://pypi.org/project/dagsleuth/): a tool that cuts a long task log down to the error that matters. The AI agent that finds the root cause and proposes a fix is in development.
+*Python, Apache Airflow, PyPI, GitHub Actions*
+
+**[Horizon](https://github.com/MouadAH2003/horizon)**
+Time-series forecasting for people and AI agents. It puts statistical and machine learning models behind one interface, backtests them against a naive baseline, and offers the tools to agents over the Model Context Protocol (MCP). On Microsoft's stock price, no model beat the baseline, and the README says so.
+*Python, statsforecast, LightGBM, MCP, Claude, pytest*
+
+**[SecureLoop](https://github.com/MouadAH2003/SecureLoop)** (hackathon prototype)
+A five-agent design that takes a GitLab security finding to a merge request: context, exploitability check, patch and test, OWASP / NIST / CIS mapping, and the write-up. The Python tools are built and tested, and a local demo shows the flow with sample data. Built for the GitLab AI Hackathon.
+*Python, GitLab Duo Agent Platform, Claude, Flask, pytest*
 
 ## Technical skills
 
