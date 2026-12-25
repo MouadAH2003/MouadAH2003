@@ -17,7 +17,7 @@ I build production data pipelines and AI systems, with a focus on agentic AI, re
 
 ## Featured projects
 
-**[ContextOS](https://github.com/MouadAH2003/ContextOS)**
+**[ContextOS](https://github.com/MouadAH2003/ContextOS)** (in progress)
 A context debugger for RAG and agent systems. It assembles the context a model would receive, saves it as a snapshot with the source of every item, and checks it with 12 rules for problems such as stale facts, duplicates and sources that disagree. The Context Inspector web UI shows it all on one screen.
 *FastAPI, SQLAlchemy, PostgreSQL / SQLite, Next.js, TypeScript, Docker, pytest*
 
