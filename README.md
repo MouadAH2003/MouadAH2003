@@ -41,9 +41,9 @@ A five-agent design that takes a GitLab security finding to a merge request: con
 | **Retrieval** | RAG, hybrid lexical-semantic search, embeddings, pgvector, Qdrant |
 | **Machine learning** | TensorFlow, PyTorch, JAX, Vertex AI, TFX |
 | **Data engineering** | BigQuery, Airflow (Cloud Composer), Dataiku, Kafka, Spark, Dataflow / Apache Beam, Pub/Sub, dbt |
-| **Backend & databases** | FastAPI, Flask, PostgreSQL, pytest, MongoDB, Redis |
-| **Cloud & MLOps** | GCP, Docker, Kubernetes (GKE), Terraform, GitHub Actions, AWS, Azure, Pulumi, Helm, ArgoCD, Kubeflow |
-| **Languages** | Python, SQL, Bash, JavaScript, Java, C++ |
+| **Backend & databases** | FastAPI, PostgreSQL, Redis |
+| **Cloud & MLOps** | GCP, Docker, Kubernetes (GKE), Terraform, GitHub Actions, AWS, Azure, Helm, ArgoCD, Kubeflow |
+| **Languages** | Python, SQL, Java |
 
 **Currently exploring:** agent frameworks such as LangGraph and CrewAI, and evaluation and guardrails for LLM agents.
 
